@@ -1,6 +1,7 @@
 // Membuat supabase/data-contoh-1.sql, -2.sql, ... dari data demo yang sama dengan
 // mode demo aplikasi. Dipecah supaya tiap file muat di SQL Editor Supabase.
 // Jalankan: npm run data-contoh
+// Jalankan: npm run data-contoh
 import { readFileSync, writeFileSync, readdirSync, unlinkSync } from 'node:fs'
 import { buatDataDemo } from '../src/demo.js'
 import { ATURAN, LAINNYA, POLA_UANG, POLA_CABANG, POLA_GL, AWAL_INTACT } from '../src/demoKolom.js'
