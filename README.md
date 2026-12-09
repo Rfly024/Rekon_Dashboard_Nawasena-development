@@ -4,7 +4,7 @@ Dashboard untuk memantau rekonsiliasi IRS unit ECO di semua server: status modul
 
 ## Struktur
 
-```
+```bash
 index.html
 src/main.jsx      kerangka aplikasi: login gate, header, tab, filter, pop-up alert
 src/pages/        satu file per halaman: Login, Ringkasan (Overview), MatchMK, StatusGL, UnitKerja, DataTransaksi, StatusModul, Riwayat
@@ -130,5 +130,6 @@ Alert dihitung dari data (bukan teks tetap): unmatch lewat SLA T+2 (kritis), T+1
 
 Selisih nominal tidak pernah di-match. Di tab Match Otomatis (MK) > Selisih nominal, operator/admin mencentang selisih yang sudah dicek, mengisi catatan (wajib), lalu menekan Konfirmasi selisih. Fungsi database `konfirmasi_selisih` mengecek ulang (nominal memang beda, kode MK sama, keduanya masih Unmatched) dan mencatatnya di Riwayat Match. Transaksinya tetap Unmatched. Konfirmasi bisa dibatalkan dari Riwayat Match.
 
-#   R e k o n _ D a s h b o a r d _ N a w a s e n a - d e v e l o p m e n t  
+#   R e k o n _ D a s h b o a r d _ N a w a s e n a - d e v e l o p m e n t 
+ 
  
